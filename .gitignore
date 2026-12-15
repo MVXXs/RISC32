@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+.idea/
+TestResults/
+*.user
+*.img
+*.bin
+*.log
+!src/examples/disks/*.img

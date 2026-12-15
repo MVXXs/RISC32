@@ -1,0 +1,9 @@
+; LIFO: первым вернётся 23
+LDI R2, 7
+PUSH R2
+LDI R2, 23
+PUSH R2
+POP R3
+POP R4
+SUB R0, R3, R4
+HALT

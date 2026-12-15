@@ -1,0 +1,9 @@
+; (12 + 8) * 4 - 10
+LDI R1, 12
+LDI R2, 8
+ADD R0, R1, R2
+LDI R3, 4
+MUL R0, R0, R3
+LDI R4, 10
+SUB R0, R0, R4
+HALT

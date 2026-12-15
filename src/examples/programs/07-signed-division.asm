@@ -1,0 +1,7 @@
+; -23 = -7 * 3 - 2
+LDI R1, -23
+LDI R2, 3
+DIV R3, R1, R2
+MOD R4, R1, R2
+ADD R0, R3, R4
+HALT
